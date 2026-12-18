@@ -1,6 +1,6 @@
 # Privacy Policy – SJI Halal Ingredients & E-Codes
 
-*Effective date: [DATE]*  ·  *Developer: [DEVELOPER_NAME]*  ·  *Contact: [SUPPORT_EMAIL]*
+*Effective date: 18 Dec 2026
 
 ## Summary
 
